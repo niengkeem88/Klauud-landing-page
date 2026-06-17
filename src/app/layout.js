@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Jets Animated Landing Page",
-  description: "Jets Animated Landing Page built for jet agencies and travel companies.",
+  title: "Klauud — Cloud Services",
+  description: "Klauud is a premium cloud services platform designed for modern businesses. Scalable infrastructure, seamless deployment, and enterprise-grade security.",
 };
 
 export default function RootLayout({ children }) {

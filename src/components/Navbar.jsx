@@ -1,63 +1,63 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
-import NavItem from "./NavbarItem";
-import Image from "next/image";
-import skyightLogo from "@/assets/images/logo.svg";
+import React, { useState } from 'react';
+import Image from 'next/image';
+import { Menu, X } from 'lucide-react';
+import NavItem from './NavbarItem';
+import klauudLogo from "@/assets/images/logo.svg";
+
+const navLinks = [
+    { text: "SOLUTIONS" },
+    { text: "PLATFORM" },
+    { text: "PRICING" },
+];
+
+const contactLinks = [
+    { text: "DOCS" },
+    { text: "BLOG" },
+    { text: "CONTACT" },
+];
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
-    // Prevent scrolling when sidebar is open
-    useEffect(() => {
-        if (isOpen) {
-            document.body.style.overflow = "hidden";
-        } else {
-            document.body.style.overflow = "unset";
-        }
-    }, [isOpen]);
-
-    const navLinks = [
-        { text: "About", href: "#" },
-        { text: "Our Fleet", href: "#" },
-        { text: "Advantages", href: "#" },
-        { text: "Global", href: "#" },
-    ];
-
-    const contactLinks = [
-        { text: "+971 54 432 5050", href: "tel:+971544325050" },
-        { text: "info@jeskojets.com", href: "mailto:info@jeskojets.com" },
-    ];
-
     return (
         <>
-            <nav className="fixed top-0 left-0 w-full flex items-center justify-between px-10 lg:px-20 py-8 text-[10px] z-[100] pointer-events-none">
-                {/* Desktop Left - Hidden below LG */}
-                <div className="hidden lg:flex items-center gap-4 tracking-tight pointer-events-auto">
-                    {navLinks.map((link) => (
-                        <NavItem key={link.text} text={link.text} />
-                    ))}
-                </div>
+            <nav className="fixed top-8 left-0 right-0 z-50 flex justify-center px-6 pointer-events-none">
+                <div className="w-full max-w-7xl flex items-center justify-between bg-white/10 backdrop-blur-xl rounded-full px-4 sm:px-6 py-2 sm:py-3 border border-white/20 shadow-lg pointer-events-none">
+                    {/* Desktop Left - Hidden below LG */}
+                    <div className="hidden lg:flex items-center gap-4 tracking-tight pointer-events-auto">
+                        {navLinks.map((link) => (
+                            <NavItem key={link.text} text={link.text} />
+                        ))}
+                    </div>
 
-                {/* Empty space in middle for the animated logo to land */}
-                <div className="w-[150px] hidden lg:block" />
+                    {/* Center Logo */}
+                    <div className="flex items-center gap-2 pointer-events-auto">
+                        <Image
+                            src={klauudLogo}
+                            alt="Klauud Logo"
+                            width={90}
+                            className="brightness-0 invert"
+                        />
+                    </div>
 
-                {/* Desktop Right - Hidden below LG */}
-                <div className="hidden lg:flex items-center gap-4 tracking-tight pointer-events-auto">
-                    {contactLinks.map((link) => (
-                        <NavItem key={link.text} text={link.text} />
-                    ))}
-                </div>
+                    {/* Desktop Right - Hidden below LG */}
+                    <div className="hidden lg:flex items-center gap-4 tracking-tight pointer-events-auto">
+                        {contactLinks.map((link) => (
+                            <NavItem key={link.text} text={link.text} />
+                        ))}
+                    </div>
 
-                {/* Mobile Menu Icon - Only visible below LG at the right corner */}
-                <div className="lg:hidden flex w-full justify-end pointer-events-auto">
-                    <button
-                        onClick={() => setIsOpen(true)}
-                        className="text-white p-2 hover:bg-white/10 rounded-sm transition-all duration-300 cursor-pointer"
-                    >
-                        <Menu size={20} strokeWidth={1.5} />
-                    </button>
+                    {/* Mobile Menu Icon - Only visible below LG at the right corner */}
+                    <div className="lg:hidden flex w-full justify-end pointer-events-auto">
+                        <button
+                            onClick={() => setIsOpen(true)}
+                            className="text-white p-2 hover:bg-white/10 rounded-sm transition-all duration-300 cursor-pointer"
+                        >
+                            <Menu size={20} strokeWidth={1.5} />
+                        </button>
+                    </div>
                 </div>
             </nav>
 
@@ -79,8 +79,8 @@ const Navbar = () => {
                     {/* Sidebar Header: Logo & Close Icon */}
                     <div className="flex items-center justify-between mb-20">
                         <Image
-                            src={skyightLogo}
-                            alt="Logo"
+                            src={klauudLogo}
+                            alt="Klauud Logo"
                             width={120}
                             className="brightness-0 invert"
                         />

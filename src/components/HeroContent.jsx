@@ -7,33 +7,33 @@ const HeroContent = () => {
             {/* Left Section */}
             <div className="flex-1 max-w-md">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[66px] leading-14 pt-16 pb-16 tracking-tight font-bold ">
-                    We are<br />movement
+                    Cloud<br />infrastructure
                 </h1>
 
                 <div className="space-y-4">
                     <h2 className="text-base sm:text-lg leading-5">
-                        Your<br />
-                        freedom to<br />
-                        enjoy life
+                        Scale<br />
+                        without<br />
+                        limits
                     </h2>
 
                     <p>——</p>
 
                     <p className="text-xs regular font-semibold leading-4 text-white max-w-[300px]">
-                        Every flight is designed around your comfort, time, and ambitions — so you can focus on what truly matters, while we take care of everything else.
+                        Klauud delivers enterprise-grade cloud infrastructure designed for speed, reliability, and security — so your team can focus on building, not managing servers.
                     </p>
                 </div>
             </div>
 
-            {/* Middle Section - Airplane Window (your images go here) */}
+            {/* Middle Section - Cloud Portal Window */}
             <div className="flex-1 flex items-center justify-center text-3xl cursor-pointer">
-                <p>Jesko Jets</p>
+                <p className="text-white/60 text-xl tracking-widest uppercase">Klauud</p>
             </div>
 
             {/* Right Section */}
             <div className="flex-1 max-w-md flex flex-col items-end">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[60px] font-bold leading-14 text-right pt-52 pb-20">
-                    We are<br />distinction
+                    We are<br />the cloud
                 </h1>
 
                 <div className="flex flex-col items-end gap-6 mt-auto">
@@ -48,7 +48,7 @@ const HeroContent = () => {
                             <span>SCROLL DOWN</span>
                         </button>
                         <button className="text-[9px] tracking-tight hover:opacity-80 transition-opacity">
-                            TO START THE JOURNEY
+                            EXPLORE THE PLATFORM
                         </button>
                     </div>
                 </div>
